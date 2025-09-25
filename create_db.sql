@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS FitConnet;
+
+USE FitConnet;
+
+CREATE TABLE IF NOT EXISTS usuarios (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nombre VARCHAR(255) NOT NULL,
+    correo_electronico VARCHAR(255) UNIQUE NOT NULL,
+    contrasena VARCHAR(255) NOT NULL,
+    id_objetivo INT DEFAULT 1
+);
